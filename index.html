@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rekast game recorder</title>
+<meta name="claude:search" content="Website and download page for Rekast, a free Windows app that records PC games automatically. Shows the app's library, clip trimmer and settings with real screenshots, explains how recording works, and answers questions about installing it. Bright red hero with dark app screenshots. Also: landing page, screen recorder, gameplay capture, clips.">
+<meta name="description" content="Rekast is a free Windows app that starts recording when your game opens and saves the video when you close it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--red:#ff4d5e;--night:#14171f;--white:#fff;--soft:#5a6070}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--white);color:var(--night);font:17px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.big{font-family:"Barlow Semi Condensed",Bahnschrift,"Arial Narrow",sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,68px);line-height:1;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.2vw,48px);line-height:1.05;font-weight:700}
+h3{font-size:22px;line-height:1.2;font-weight:600}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+header{background:var(--red);padding:0 max(5vw,20px);overflow:hidden}
+nav{max-width:1240px;margin:auto;display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding:18px 0}
+nav strong{font:700 26px/1 "Barlow Semi Condensed",Bahnschrift,sans-serif;display:flex;align-items:center;gap:10px;margin-right:auto}
+nav img{width:36px;height:36px}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{max-width:1240px;margin:auto;padding-top:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:end}
+.hero p{font-size:20px;line-height:1.45;margin-top:18px;max-width:46ch;font-weight:500}
+.get{display:grid;gap:10px;justify-items:start}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 28px;border-radius:29px;background:var(--night);color:#fff;font:600 19px/1.1 Barlow,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn i{width:14px;height:14px;border-radius:50%;background:var(--red);flex:none}
+.btn:hover{background:#000}
+.get small,.note{font-size:15px;font-weight:500}
+.shot{grid-column:1/-1;margin-top:clamp(12px,2vw,28px);border-radius:14px 14px 0 0;overflow:hidden;background:var(--night);box-shadow:0 0 0 1px #14171f,0 -6px 60px rgba(80,0,14,.35);max-height:640px}
+.shot img{width:100%}
+.how{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.screen{position:relative;border-radius:10px;overflow:hidden;border:10px solid var(--night)}
+.pill{position:absolute;top:5%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:9px;background:rgba(20,23,31,.9);color:#fff;border-radius:99px;padding:8px 17px 8px 15px;font-weight:600;font-size:15px;line-height:1.3}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--red)}
+ol{list-style:none;margin:26px 0 0;padding:0;position:relative}
+ol li{position:relative;padding:0 0 24px 36px}
+ol li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--night);z-index:1}
+ol li::after{content:"";position:absolute;left:9px;top:14px;bottom:-14px;width:4px;background:var(--night)}
+ol li:nth-child(2)::before{background:var(--red);border-color:var(--red)}
+ol li:nth-child(2)::after{background:var(--red)}
+ol li:last-child{padding-bottom:0}ol li:last-child::after{display:none}
+ol p,.facts p{color:var(--soft)}
+.dark{background:var(--night);color:#fff}
+.dark p{color:#b4bbc9}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(28px,4vw,64px);align-items:center}
+.split img{border-radius:10px;box-shadow:0 0 0 1px #343b4a}
+.split p{margin-top:16px}
+.dark kbd{color:#fff;border-color:#5a6377}
+kbd{font:600 .92em/1 "Barlow Semi Condensed",Bahnschrift,sans-serif;border:1.5px solid var(--night);border-radius:5px;padding:2px 8px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:44px}
+.facts>div{border-top:3px solid var(--night);padding-top:16px}
+.facts p{margin-top:6px}
+.red{background:var(--red)}
+.inst{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px)}
+.inst .btn{margin:26px 0 12px}
+.inst dl{margin:0;display:grid;gap:22px}
+.inst dt{font:600 22px/1.2 "Barlow Semi Condensed",Bahnschrift,sans-serif}
+.inst dd{margin:4px 0 0;max-width:60ch}
+details{border-bottom:1.5px solid #d5d8df}
+details:first-of-type{border-top:1.5px solid #d5d8df;margin-top:32px}
+summary{cursor:pointer;padding:18px 40px 18px 0;font:600 21px/1.3 "Barlow Semi Condensed",Bahnschrift,sans-serif;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:30px;font-weight:400;line-height:1.2}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:20px;color:var(--soft);max-width:72ch}
+footer{background:var(--night);color:#b4bbc9;padding:36px max(5vw,20px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+footer p{max-width:80ch}
+[hidden]{display:none!important}
+@media(max-width:900px){.how,.split,.inst,.hero{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.shot img{width:150%;max-width:none}}
+@media(max-width:560px){.facts{grid-template-columns:minmax(0,1fr)}nav a{font-size:16px}nav{gap:0 20px}nav strong{width:100%}.shot img{width:210%}.pill{font-size:13px;padding:6px 13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <strong><img src="img/icon.png" alt="">Rekast</strong>
+    <a href="#how">How it works</a><a href="#clips">Clips</a><a href="#install">Install</a><a href="#questions">Questions</a>
+  </nav>
+  <div class="hero">
+    <div><h1>Records your games so you don’t have to remember to</h1>
+      <p>Rekast starts recording when a game opens and saves the video when you close it.</p></div>
+    <div class="get"><a class="btn dl" href="#install"><i></i>Download for Windows</a>
+      <small>Free. Windows 10 or 11, 64-bit. 60 MB.</small><small class="msg" role="status" hidden></small></div>
+    <div class="shot"><img src="img/library.webp" width="1980" height="1230" alt="The Rekast window: a recording in progress at the top and a library of game videos grouped by day"></div>
+  </div>
+</header>
+<main>
+<section class="band" id="how"><div class="in how">
+  <div class="screen"><img src="img/game.webp" width="1600" height="900" alt="A platform game with a small Recording notice at the top of the screen"><span class="pill"><i></i>Recording</span></div>
+  <div><h2>You play. It records.</h2>
+    <ol>
+      <li><h3>Open a game</h3><p>Rekast waits next to the clock and notices when a game comes up.</p></li>
+      <li><h3>Recording starts</h3><p>A small notice shows for three seconds, then gets out of the way. It’s kept out of the video.</p></li>
+      <li><h3>Close the game</h3><p>The video is saved under the game’s name and shows up in your library.</p></li>
+    </ol></div>
+</div></section>
+
+<section class="band dark" id="clips"><div class="in split">
+  <div><h2>Cut the good part out</h2>
+    <p>Open any recording, press <kbd>I</kbd> where the moment starts and <kbd>O</kbd> where it ends, then create the clip. The full recording stays as it was.</p>
+    <p>Everything is a normal MP4 file, ready for any editor or upload.</p></div>
+  <img src="img/player.webp" width="1980" height="1230" loading="lazy" alt="The Rekast player with a section of the video selected and a Create clip button">
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Set it once</h2>
+  <div class="facts">
+    <div><h3>Up to 240 frames per second</h3><p>Records at your screen’s own resolution, with three quality levels.</p></div>
+    <div><h3>Uses your graphics card</h3><p>Encodes on NVIDIA, AMD or Intel hardware when it can, and on the processor when it can’t.</p></div>
+    <div><h3>Your own shortcuts</h3><p><kbd>F7</kbd> starts or stops, <kbd>F8</kbd> opens Rekast. Change them to any key, mouse side button or Xbox controller button.</p></div>
+    <div><h3>Game sound, and you</h3><p>Records what you hear. Turn on the microphone to add your voice.</p></div>
+    <div><h3>You choose what counts</h3><p>Add a game Rekast missed, or tell it to never record a program.</p></div>
+    <div><h3>Stays on your PC</h3><p>No account and no uploads. Videos go to a folder you pick.</p></div>
+  </div>
+</div></section>
+
+<section class="band red" id="install"><div class="in inst">
+  <div><h2>Install Rekast</h2>
+    <a class="btn dl" href="#install"><i></i>Download for Windows</a>
+    <p class="note">Version 1.1.0</p><p class="note msg" role="status" hidden></p></div>
+  <dl>
+    <div><dt>Run the file</dt><dd>Open Rekast-Setup.exe and click Install. It doesn’t need administrator rights.</dd></div>
+    <div><dt>If Windows shows a blue warning</dt><dd>Rekast isn’t code-signed yet, so Windows may say it protected your PC. If you downloaded it from this page, click “More info”, then “Run anyway”.</dd></div>
+    <div><dt>Set your game to borderless</dt><dd>“Borderless” or “windowed fullscreen” works best. In exclusive fullscreen the recording notice can’t appear.</dd></div>
+  </dl>
+</div></section>
+
+<section class="band" id="questions"><div class="in">
+  <h2>Questions</h2>
+  <details open><summary>How much space do recordings take?</summary><p>At Maximum quality, expect very roughly 20 to 60 GB per hour, depending on the game, your resolution and the frame rate. High and Light make smaller files. Rekast stops by itself before the disk fills up.</p></details>
+  <details><summary>Does it record my desktop too?</summary><p>It records the whole display. If you switch to another window without closing the game, that window is in the video. Press F7 to stop whenever you want.</p></details>
+  <details><summary>Will it slow my game down?</summary><p>Recording always uses some resources. With a supported graphics card most of the work happens on its video encoder. If Settings says “CPU”, expect a bigger effect, and try a lower quality or frame rate.</p></details>
+  <details><summary>Does it start with Windows?</summary><p>Yes, so it’s ready when you play. Turn it off in Settings, under App.</p></details>
+  <details><summary>How do I remove it?</summary><p>Open Windows Settings, then Apps, and uninstall Rekast. Your videos stay where they are.</p></details>
+</div></section>
+</main>
+<footer><div class="in"><p>Rekast 1.1.0. The games shown here are made up.</p>
+<p>Rekast includes <a href="https://github.com/FFmpeg/FFmpeg/tree/43ba638651">FFmpeg</a>, licensed under GPL version 3 and <a href="https://github.com/BtbN/FFmpeg-Builds">built by BtbN</a>. All license texts are installed with the app.</p></div></footer>
+<script>
+{
+  // Where the installer lives. On GitHub Pages it is worked out from the address:
+  // it points at Rekast-Setup.exe in the repository's latest release.
+  const host = location.hostname, owner = host.endsWith(".github.io") && host.split(".")[0];
+  const repo = location.pathname.split("/")[1] || (owner && owner + ".github.io");
+  const url = owner ? `https://github.com/${owner}/${repo}/releases/latest/download/Rekast-Setup.exe` : "";
+  for (const a of document.querySelectorAll(".dl")) {
+    if (url) { a.href = url; continue; }
+    a.addEventListener("click", e => {
+      e.preventDefault();
+      const m = a.parentElement.querySelector(".msg");
+      m.textContent = "This is a preview. The download works once the site is published.";
+      m.hidden = false;
+    });
+  }
+}
+</script>
+</body>
+</html>
